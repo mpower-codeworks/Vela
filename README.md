@@ -19,9 +19,11 @@ Scintilla engine and lexer.
     <tr>
         <td align="left" width="30%" valign="middle">
             <img src="images/blue_code.jpg" width="100%" alt="blue_code.jpg"><br>
+            𝖲𝗒𝗇𝗍𝖺𝗑 𝖧𝗂𝗀𝗁𝗅𝗂𝗀𝗁𝗍𝗂𝗇𝗀 𝖣𝖺𝗋𝗄 𝖡𝗅𝗎𝖾 𝖡𝖺𝖼𝗄𝗀𝗋𝗈𝗎𝗇𝖽
         </td>
         <td align="left" width="30%" valign="middle">
             <img src="images/black_code_menu.jpg" width="100%" alt="black_code_menu.jpg"><br>
+            𝖲𝗒𝗇𝗍𝖺𝗑 𝖧𝗂𝗀𝗁𝗅𝗂𝗀𝗁𝗍𝗂𝗇𝗀 𝖡𝗅𝖺𝖼𝗄 𝖡𝖺𝖼𝗄𝗀𝗋𝗈𝗎𝗇𝖽 𝗐𝗂𝗍𝗁 𝖥𝗅𝗈𝖺𝗍𝗂𝗇𝗀 𝖬𝖾𝗇𝗎
         </td>
     </tr>
     <tr>
