@@ -96,7 +96,7 @@ menu at current caret position.
 𝗆𝖾𝗇𝗎 𝖺𝗍 𝖼𝗎𝗋𝗋𝖾𝗇𝗍 𝖼𝖺𝗋𝖾𝗍 𝗉𝗈𝗌𝗂𝗍𝗂𝗈𝗇.
 
 <br>
-<img src="images/copy.png" align="left" width="20%" alt="copy.png">
+<img src="images/copy.png" align="left" width="26%" alt="copy.png">
 <!--
 Menu items are placed so common choices are closest. Combined with
 the floating menu, this design helps achieve minimal distraction
@@ -131,4 +131,4 @@ and many more similar.
 <img src="images/nomasmouse.png" width="28%" alt="No Mas Mouse">
 
 <br>
-<img src="images/hidemouse.png" align="left" width="20%" alt="hidemouse.png">
+<img src="images/hidemouse.png" align="left" width="28%" alt="hidemouse.png">
