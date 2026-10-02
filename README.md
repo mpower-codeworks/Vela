@@ -39,6 +39,7 @@ Scintilla engine and lexer.
     
 </table>
 
+<br>
 <img src="images/pfr.png" width="50%" alt="Pepperidge Farm Remembers">
 <!--
 Vela remembers, too. It saves user style preferences to the Win32 registry
