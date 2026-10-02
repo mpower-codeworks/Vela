@@ -35,12 +35,12 @@ Scintilla engine and lexer.
             <img src="images/black_code_menu.jpg" width="100%" alt="black_code_menu.jpg"><br>
             𝖲𝗒𝗇𝗍𝖺𝗑 𝖧𝗂𝗀𝗁𝗅𝗂𝗀𝗁𝗍𝗂𝗇𝗀 𝖡𝗅𝖺𝖼𝗄 𝗐𝗂𝗍𝗁 𝖥𝗅𝗈𝖺𝗍𝗂𝗇𝗀 𝖬𝖾𝗇𝗎
         </td>
-    </tr>       
-    
+    </tr>    
 </table>
 
 <br>
 <img src="images/pfr.png" width="50%" alt="Pepperidge Farm Remembers">
+
 <!--
 Vela remembers, too. It saves user style preferences to the Win32 registry
 with a file extension key. This allows the user to set Vela as the default
@@ -54,17 +54,29 @@ Double-clicking each of these files:
 
 <table>
     <tr>
-        <td align="left" width="25%" valign="middle">
+        <td align="middle" width="25%" valign="middle">
             <img src="images/sample.png" width="75%" alt="sample.png">
         </td>
-        <td align="left" width="25%" valign="middle">
+        <td align="middle" width="25%" valign="middle">
             <img src="images/sample2.png" width="75%" alt="sample2.png">
         </td>
     </tr>
+</table>
+
 <!--
 Launches Vela with custom settings for that file type.
 -->
-𝖫𝖺𝗎𝗇𝖼𝗁𝖾𝗌 𝖵𝖾𝗅𝖺 𝗐𝗂𝗍𝗁 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝖾𝗍𝗍𝗂𝗇𝗀𝗌 𝖿𝗈𝗋 𝗍𝗁𝖺𝗍 𝖿𝗂𝗅𝖾 𝗍𝗒𝗉𝖾.
 
-<img src="images/vela_sample.jpg" width="30%" alt="vela_sample.jpg">
-<img src="images/vela_sample2.jpg" width="30%" alt="vels_sample2.jpg">
+𝖫𝖺𝗎𝗇𝖼𝗁𝖾𝗌 𝖵𝖾𝗅𝖺 𝗐𝗂𝗍𝗁 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝖾𝗍𝗍𝗂𝗇𝗀𝗌 𝖿𝗈𝗋 𝗍𝗁𝖺𝗍 𝖿𝗂𝗅𝖾 𝗍𝗒𝗉𝖾.
+<table>
+    <tr>
+        <td align="left" width="25%" valign="middle">
+            <img src="images/vela_sample.jpg" width="100%" alt="vela_sample.jpg">
+        </td>
+        <td align="left" width="25%" valign="middle">
+            <img src="images/vela_sample2.jpg" width="100%" alt="vels_sample2.jpg">
+        </td>
+    </tr>
+</table>
+
+
