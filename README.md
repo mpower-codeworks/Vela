@@ -39,4 +39,4 @@ Scintilla engine and lexer.
     
 </table>
 
-<img src="images/pfr.png" width="50%" alt="pfr.png">
+<img src="images/pfr.png" width="50%" alt="Pepperidge Farm Remembers">
