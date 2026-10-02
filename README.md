@@ -38,4 +38,4 @@ Scintilla engine and lexer.
     </tr>
 </table>
 
-<img src="images/pfr.png" width="30%" alt="pfr.png">
+<img src="images/pfr.png" width="60%" alt="pfr.png">
