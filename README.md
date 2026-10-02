@@ -128,7 +128,7 @@ and many more similar.
 𝖺𝗇𝖽 𝗆𝖺𝗇𝗒 𝗆𝗈𝗋𝖾 𝗌𝗂𝗆𝗂𝗅𝖺𝗋.
 
 <br>
-<img src="images/nomasmouse.png" width="28%" alt="No Mas Mouse">
+<img src="images/nomasmouse.png" width="32%" alt="No Mas Mouse">
 
 <br>
-<img src="images/hidemouse.png" align="left" width="28%" alt="hidemouse.png">
+<img src="images/hidemouse.png" align="left" width="38%" alt="hidemouse.png">
