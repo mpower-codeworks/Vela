@@ -80,3 +80,18 @@ Launches Vela with custom settings for that file type.
 
 <br>
 <img src="images/themenu.png" width="20%" alt="The Menu">
+
+<!--
+Vela uses the Win32 System Menu instead of the traditional menu bar.
+It can be triggered with the ESC key, clicking on the upper left icon,
+or by right-clicking anywhere in the editor window or title bar for a
+floating menu local to the user's position. ESC triggers the menu at
+current caret position.
+-->
+
+𝖵𝖾𝗅𝖺 𝗎𝗌𝖾𝗌 𝗍𝗁𝖾 𝖶𝗂𝗇𝟥𝟤 𝖲𝗒𝗌𝗍𝖾𝗆 𝖬𝖾𝗇𝗎 𝗂𝗇𝗌𝗍𝖾𝖺𝖽 𝗈𝖿 𝗍𝗁𝖾 𝗍𝗋𝖺𝖽𝗂𝗍𝗂𝗈𝗇𝖺𝗅 𝗆𝖾𝗇𝗎 𝖻𝖺𝗋.
+𝖨𝗍 𝖼𝖺𝗇 𝖻𝖾 𝗍𝗋𝗂𝗀𝗀𝖾𝗋𝖾𝖽 𝗐𝗂𝗍𝗁 𝗍𝗁𝖾 𝖤𝖲𝖢 𝗄𝖾𝗒, 𝖼𝗅𝗂𝖼𝗄𝗂𝗇𝗀 𝗈𝗇 𝗍𝗁𝖾 𝗎𝗉𝗉𝖾𝗋 𝗅𝖾𝖿𝗍 𝗂𝖼𝗈𝗇,
+𝗈𝗋 𝖻𝗒 𝗋𝗂𝗀𝗁𝗍-𝖼𝗅𝗂𝖼𝗄𝗂𝗇𝗀 𝖺𝗇𝗒𝗐𝗁𝖾𝗋𝖾 𝗂𝗇 𝗍𝗁𝖾 𝖾𝖽𝗂𝗍𝗈𝗋 𝗐𝗂𝗇𝖽𝗈𝗐 𝗈𝗋 𝗍𝗂𝗍𝗅𝖾 𝖻𝖺𝗋 𝖿𝗈𝗋 𝖺
+𝖿𝗅𝗈𝖺𝗍𝗂𝗇𝗀 𝗆𝖾𝗇𝗎 𝗅𝗈𝖼𝖺𝗅 𝗍𝗈 𝗍𝗁𝖾 𝗎𝗌𝖾𝗋'𝗌 𝗉𝗈𝗌𝗂𝗍𝗂𝗈𝗇. 𝖤𝖲𝖢 𝗍𝗋𝗂𝗀𝗀𝖾𝗋𝗌 𝗍𝗁𝖾 𝗆𝖾𝗇𝗎 𝖺𝗍
+𝖼𝗎𝗋𝗋𝖾𝗇𝗍 𝖼𝖺𝗋𝖾𝗍 𝗉𝗈𝗌𝗂𝗍𝗂𝗈𝗇.
+
