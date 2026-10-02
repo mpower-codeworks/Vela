@@ -121,3 +121,5 @@ best and hand-breakers more often. Vela offers:
 `𝖤𝖲𝖢 𝖫𝖤𝖥𝖳 𝖤𝖭𝖳𝖤𝖱` 𝖭𝖾𝗐 𝖥𝗂𝗅𝖾 <br>
 
 `𝖤𝖲𝖢 𝖫𝖤𝖥𝖳 𝖣𝖮𝖶𝖭 𝖤𝖭𝖳𝖤𝖱` 𝖮𝗉𝖾𝗇 𝖤𝗑𝗂𝗌𝗍𝗂𝗇𝗀 𝖥𝗂𝗅𝖾 <br>
+
+and many more similar. 
