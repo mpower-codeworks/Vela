@@ -13,7 +13,7 @@ Scintilla engine and lexer.
 
 𝖵𝖾𝗅𝖺 𝗎𝗌𝖾𝗌 𝗍𝗁𝖾 [Scintilla](https://scintilla.org/) 𝖾𝗇𝗀𝗂𝗇𝖾 𝖺𝗇𝖽 𝗅𝖾𝗑𝖾𝗋.
 
-<img src="images/views.png" width="12%" alt="Font Selection">
+<img src="images/views.png" width="12%" alt="views.png">
 
 <table>
     <tr>
@@ -37,3 +37,5 @@ Scintilla engine and lexer.
         </td>
     </tr>
 </table>
+
+<img src="images/pfr.png" width="30%" alt="pfr.png">
