@@ -114,6 +114,7 @@ best and hand-breakers more often. Vela offers:
 `ESC LEFT DOWN ENTER` Open Existing File 
 -->
 <br>
+<br>
 𝖳𝗋𝗒 𝗂𝗍 𝗈𝗎𝗍: 𝖢𝗍𝗋𝗅-𝖭 𝖭𝖾𝗐 𝖺𝗇𝖽 𝖢𝗍𝗋𝗅-𝖮 𝖮𝗉𝖾𝗇 𝖾𝗌𝗉𝖾𝖼𝗂𝖺𝗅𝗅𝗒 𝖼𝖺𝗇 𝖻𝖾 𝖼𝗅𝗎𝗆𝗌𝗒 𝖺𝗍
 𝖻𝖾𝗌𝗍 𝖺𝗇𝖽 𝗁𝖺𝗇𝖽-𝖻𝗋𝖾𝖺𝗄𝖾𝗋𝗌 𝗆𝗈𝗋𝖾 𝗈𝖿𝗍𝖾𝗇. 𝖵𝖾𝗅𝖺 𝗈𝖿𝖿𝖾𝗋𝗌:
 
