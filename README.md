@@ -106,4 +106,15 @@ from the work flow.
 𝗍𝗁𝖾 𝖿𝗅𝗈𝖺𝗍𝗂𝗇𝗀 𝗆𝖾𝗇𝗎, 𝗍𝗁𝗂𝗌 𝖽𝖾𝗌𝗂𝗀𝗇 𝗁𝖾𝗅𝗉𝗌 𝖺𝖼𝗁𝗂𝖾𝗏𝖾 𝗆𝗂𝗇𝗂𝗆𝖺𝗅 𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇
 𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝗐𝗈𝗋𝗄 𝖿𝗅𝗈𝗐.
 
+<!--
+Try it out: Ctrl-N New and Ctrl-O Open especially can be clumsy at
+best and hand-breakers more often. Vela offers:
 
+`ESC LEFT ENTER` New File
+`ESC LEFT DOWN ENTER` Open Existing File
+-->
+𝖳𝗋𝗒 𝗂𝗍 𝗈𝗎𝗍: 𝖢𝗍𝗋𝗅-𝖭 𝖭𝖾𝗐 𝖺𝗇𝖽 𝖢𝗍𝗋𝗅-𝖮 𝖮𝗉𝖾𝗇 𝖾𝗌𝗉𝖾𝖼𝗂𝖺𝗅𝗅𝗒 𝖼𝖺𝗇 𝖻𝖾 𝖼𝗅𝗎𝗆𝗌𝗒 𝖺𝗍
+𝖻𝖾𝗌𝗍 𝖺𝗇𝖽 𝗁𝖺𝗇𝖽-𝖻𝗋𝖾𝖺𝗄𝖾𝗋𝗌 𝗆𝗈𝗋𝖾 𝗈𝖿𝗍𝖾𝗇. 𝖵𝖾𝗅𝖺 𝗈𝖿𝖿𝖾𝗋𝗌:
+
+`𝖤𝖲𝖢 𝖫𝖤𝖥𝖳 𝖤𝖭𝖳𝖤𝖱` 𝖭𝖾𝗐 𝖥𝗂𝗅𝖾
+`𝖤𝖲𝖢 𝖫𝖤𝖥𝖳 𝖣𝖮𝖶𝖭 𝖤𝖭𝖳𝖤𝖱` 𝖮𝗉𝖾𝗇 𝖤𝗑𝗂𝗌𝗍𝗂𝗇𝗀 𝖥𝗂𝗅𝖾
