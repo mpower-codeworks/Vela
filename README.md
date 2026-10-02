@@ -52,3 +52,4 @@ editor for .txt and .c (for example) and have each trigger a preferred look.
 𝖾𝖽𝗂𝗍𝗈𝗋 𝖿𝗈𝗋 .𝗍𝗑𝗍 𝖺𝗇𝖽 .𝖼 (𝖿𝗈𝗋 𝖾𝗑𝖺𝗆𝗉𝗅𝖾) 𝖺𝗇𝖽 𝗁𝖺𝗏𝖾 𝖾𝖺𝖼𝗁 𝗍𝗋𝗂𝗀𝗀𝖾𝗋 𝖺 𝗉𝗋𝖾𝖿𝖾𝗋𝗋𝖾𝖽 𝗅𝗈𝗈𝗄.
 
 <img src="images/sample.png" width="7%" alt="sample.png">
+<img src="images/sample2.png" width="7%" alt="sample2.png">
