@@ -59,5 +59,5 @@ Launches Vela with custom settings for that file type.
 -->
 𝖫𝖺𝗎𝗇𝖼𝗁𝖾𝗌 𝖵𝖾𝗅𝖺 𝗐𝗂𝗍𝗁 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝖾𝗍𝗍𝗂𝗇𝗀𝗌 𝖿𝗈𝗋 𝗍𝗁𝖺𝗍 𝖿𝗂𝗅𝖾 𝗍𝗒𝗉𝖾.
 
-<img src="images/vela_sample.jpg" width="20%" alt="vela_sample.jpg">
-<img src="images/vela_sample2.jpg" width="19%" alt="vels_sample2.jpg">
+<img src="images/vela_sample.jpg" width="30%" alt="vela_sample.jpg">
+<img src="images/vela_sample2.jpg" width="30%" alt="vels_sample2.jpg">
