@@ -96,4 +96,6 @@ menu at current caret position.
 𝗆𝖾𝗇𝗎 𝖺𝗍 𝖼𝗎𝗋𝗋𝖾𝗇𝗍 𝖼𝖺𝗋𝖾𝗍 𝗉𝗈𝗌𝗂𝗍𝗂𝗈𝗇.
 
 <br>
-<img src="images/copy.png" width="20%" alt="copy.png">
+<img src="images/copy.png" alighn="left" width="20%" alt="copy.png">
+
+dfdfgfd  dfs fd dgsf fdg gdf fdg sdgf dgf gfd gdf s dfs
