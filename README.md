@@ -127,4 +127,4 @@ and many more similar.
 -->
 𝖺𝗇𝖽 𝗆𝖺𝗇𝗒 𝗆𝗈𝗋𝖾 𝗌𝗂𝗆𝗂𝗅𝖺𝗋.
 
-<img src="images/nomasmouse.png" width="20%" alt="No Mas Mouse">
+<img src="images/nomasmouse.png" width="25%" alt="No Mas Mouse">
