@@ -45,11 +45,19 @@ Scintilla engine and lexer.
 Vela remembers, too. It saves user style preferences to the Win32 registry
 with a file extension key. This allows the user to set Vela as the default
 editor for .txt and .c (for example) and have each trigger a preferred look.
+Double-clicking each of these files:
 -->
-
 𝖵𝖾𝗅𝖺 𝗋𝖾𝗆𝖾𝗆𝖻𝖾𝗋𝗌, 𝗍𝗈𝗈. 𝖨𝗍 𝗌𝖺𝗏𝖾𝗌 𝗎𝗌𝖾𝗋 𝗌𝗍𝗒𝗅𝖾 𝗉𝗋𝖾𝖿𝖾𝗋𝖾𝗇𝖼𝖾𝗌 𝗍𝗈 𝗍𝗁𝖾 𝖶𝗂𝗇𝟥𝟤 𝗋𝖾𝗀𝗂𝗌𝗍𝗋𝗒
 𝗐𝗂𝗍𝗁 𝖺 𝖿𝗂𝗅𝖾 𝖾𝗑𝗍𝖾𝗇𝗌𝗂𝗈𝗇 𝗄𝖾𝗒. 𝖳𝗁𝗂𝗌 𝖺𝗅𝗅𝗈𝗐𝗌 𝗍𝗁𝖾 𝗎𝗌𝖾𝗋 𝗍𝗈 𝗌𝖾𝗍 𝖵𝖾𝗅𝖺 𝖺𝗌 𝗍𝗁𝖾 𝖽𝖾𝖿𝖺𝗎𝗅𝗍
 𝖾𝖽𝗂𝗍𝗈𝗋 𝖿𝗈𝗋 .𝗍𝗑𝗍 𝖺𝗇𝖽 .𝖼 (𝖿𝗈𝗋 𝖾𝗑𝖺𝗆𝗉𝗅𝖾) 𝖺𝗇𝖽 𝗁𝖺𝗏𝖾 𝖾𝖺𝖼𝗁 𝗍𝗋𝗂𝗀𝗀𝖾𝗋 𝖺 𝗉𝗋𝖾𝖿𝖾𝗋𝗋𝖾𝖽 𝗅𝗈𝗈𝗄.
+𝖣𝗈𝗎𝖻𝗅𝖾-𝖼𝗅𝗂𝖼𝗄𝗂𝗇𝗀 𝖾𝖺𝖼𝗁 𝗈𝖿 𝗍𝗁𝖾𝗌𝖾 𝖿𝗂𝗅𝖾𝗌:
 
 <img src="images/sample.png" width="7%" alt="sample.png">
 <img src="images/sample2.png" width="7%" alt="sample2.png">
+<!--
+Launches Vela with custom settings for that file type.
+-->
+𝖫𝖺𝗎𝗇𝖼𝗁𝖾𝗌 𝖵𝖾𝗅𝖺 𝗐𝗂𝗍𝗁 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝖾𝗍𝗍𝗂𝗇𝗀𝗌 𝖿𝗈𝗋 𝗍𝗁𝖺𝗍 𝖿𝗂𝗅𝖾 𝗍𝗒𝗉𝖾.
+
+<img src="images/vela_sample.png" width="20%" alt="vela_sample.png">
+<img src="images/vela_sample2.png" width="19%" alt="vels_sample2.png">
