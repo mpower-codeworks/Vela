@@ -4,6 +4,6 @@ Vela is a lightweight native Windows text editor built for fast,
 distraction-free editing. It features a custom simple interface,
 customizable themes, and gets out of the way.
 -->
-𝐕𝐞𝐥𝐚 𝐢𝐬 𝐚 𝐥𝐢𝐠𝐡𝐭𝐰𝐞𝐢𝐠𝐡𝐭 𝐧𝐚𝐭𝐢𝐯𝐞 𝐖𝐢𝐧𝐝𝐨𝐰𝐬 𝐭𝐞𝐱𝐭 𝐞𝐝𝐢𝐭𝐨𝐫 𝐛𝐮𝐢𝐥𝐭 𝐟𝐨𝐫 𝐟𝐚𝐬𝐭,
-𝐝𝐢𝐬𝐭𝐫𝐚𝐜𝐭𝐢𝐨𝐧-𝐟𝐫𝐞𝐞 𝐞𝐝𝐢𝐭𝐢𝐧𝐠. 𝐈𝐭 𝐟𝐞𝐚𝐭𝐮𝐫𝐞𝐬 𝐚 𝐜𝐮𝐬𝐭𝐨𝐦 𝐬𝐢𝐦𝐩𝐥𝐞 𝐢𝐧𝐭𝐞𝐫𝐟𝐚𝐜𝐞,
-𝐜𝐮𝐬𝐭𝐨𝐦𝐢𝐳𝐚𝐛𝐥𝐞 𝐭𝐡𝐞𝐦𝐞𝐬, 𝐚𝐧𝐝 𝐠𝐞𝐭𝐬 𝐨𝐮𝐭 𝐨𝐟 𝐭𝐡𝐞 𝐰𝐚𝐲.
+𝖵𝖾𝗅𝖺 𝗂𝗌 𝖺 𝗅𝗂𝗀𝗁𝗍𝗐𝖾𝗂𝗀𝗁𝗍 𝗇𝖺𝗍𝗂𝗏𝖾 𝖶𝗂𝗇𝖽𝗈𝗐𝗌 𝗍𝖾𝗑𝗍 𝖾𝖽𝗂𝗍𝗈𝗋 𝖻𝗎𝗂𝗅𝗍 𝖿𝗈𝗋 𝖿𝖺𝗌𝗍,
+𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀. 𝖨𝗍 𝖿𝖾𝖺𝗍𝗎𝗋𝖾𝗌 𝖺 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝗂𝗆𝗉𝗅𝖾 𝗂𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾,
+𝖼𝗎𝗌𝗍𝗈𝗆𝗂𝗓𝖺𝖻𝗅𝖾 𝗍𝗁𝖾𝗆𝖾𝗌, 𝖺𝗇𝖽 𝗀𝖾𝗍𝗌 𝗈𝗎𝗍 𝗈𝖿 𝗍𝗁𝖾 𝗐𝖺𝗒.
