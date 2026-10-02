@@ -12,3 +12,5 @@ Scintilla engine and lexer.
 𝖼𝗎𝗌𝗍𝗈𝗆𝗂𝗓𝖺𝖻𝗅𝖾 𝗍𝗁𝖾𝗆𝖾𝗌, 𝖺𝗇𝖽 𝗀𝖾𝗍𝗌 𝗈𝗎𝗍 𝗈𝖿 𝗍𝗁𝖾 𝗐𝖺𝗒.
 
 𝖵𝖾𝗅𝖺 𝗎𝗌𝖾𝗌 𝗍𝗁𝖾 [Scintilla](https://scintilla.org/) 𝖾𝗇𝗀𝗂𝗇𝖾 𝖺𝗇𝖽 𝗅𝖾𝗑𝖾𝗋.
+
+<img src="images/views.png" width="10%" alt="Font Selection">
