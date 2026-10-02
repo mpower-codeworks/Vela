@@ -45,4 +45,4 @@ Vela remembers, too. It saves user style preferences to the Win32 registry
 with a file extension key. This allows the user to set Vela as the default
 editor for .txt and .c (for example) and have each trigger a preferred look.
 
-<img src="images/sample.png" width="50%" alt="sample.png">
+<img src="images/sample.png" width="20%" alt="sample.png">
