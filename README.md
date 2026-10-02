@@ -52,12 +52,12 @@ Double-clicking each of these files:
 𝖾𝖽𝗂𝗍𝗈𝗋 𝖿𝗈𝗋 .𝗍𝗑𝗍 𝖺𝗇𝖽 .𝖼 (𝖿𝗈𝗋 𝖾𝗑𝖺𝗆𝗉𝗅𝖾) 𝖺𝗇𝖽 𝗁𝖺𝗏𝖾 𝖾𝖺𝖼𝗁 𝗍𝗋𝗂𝗀𝗀𝖾𝗋 𝖺 𝗉𝗋𝖾𝖿𝖾𝗋𝗋𝖾𝖽 𝗅𝗈𝗈𝗄.
 𝖣𝗈𝗎𝖻𝗅𝖾-𝖼𝗅𝗂𝖼𝗄𝗂𝗇𝗀 𝖾𝖺𝖼𝗁 𝗈𝖿 𝗍𝗁𝖾𝗌𝖾 𝖿𝗂𝗅𝖾𝗌:
 
-<img src="images/sample.jpg" width="7%" alt="sample.jpg">
-<img src="images/sample2.jpg" width="7%" alt="sample2.jpg">
+<img src="images/sample.png" width="7%" alt="sample.png">
+<img src="images/sample2.png" width="7%" alt="sample2.png">
 <!--
 Launches Vela with custom settings for that file type.
 -->
 𝖫𝖺𝗎𝗇𝖼𝗁𝖾𝗌 𝖵𝖾𝗅𝖺 𝗐𝗂𝗍𝗁 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝖾𝗍𝗍𝗂𝗇𝗀𝗌 𝖿𝗈𝗋 𝗍𝗁𝖺𝗍 𝖿𝗂𝗅𝖾 𝗍𝗒𝗉𝖾.
 
-<img src="images/vela_sample.png" width="20%" alt="vela_sample.png">
-<img src="images/vela_sample2.png" width="19%" alt="vels_sample2.png">
+<img src="images/vela_sample.jpg" width="20%" alt="vela_sample.jpg">
+<img src="images/vela_sample2.jpg" width="19%" alt="vels_sample2.jpg">
