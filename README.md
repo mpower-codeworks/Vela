@@ -78,4 +78,5 @@ Launches Vela with custom settings for that file type.
     </tr>
 </table>
 
-
+<br>
+<img src="images/themenu.png" width="30%" alt="The Menu">
