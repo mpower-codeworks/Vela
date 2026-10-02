@@ -134,3 +134,5 @@ and many more similar.
 <img src="images/nomasmouse.png" width="32%" alt="No Mas Mouse">
 
 <img src="images/hidemouse.png" align="left" width="38%" alt="hidemouse.png">
+
+<img src="images/full.png" align="left" width="50%" alt="full.png">
