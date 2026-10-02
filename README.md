@@ -6,9 +6,7 @@ customizable themes, and gets out of the way. Vela uses the
 Scintilla engine and lexer.
 -->
 𝖵𝖾𝗅𝖺 𝗂𝗌 𝖺 𝗅𝗂𝗀𝗁𝗍𝗐𝖾𝗂𝗀𝗁𝗍 𝗇𝖺𝗍𝗂𝗏𝖾 𝖶𝗂𝗇𝖽𝗈𝗐𝗌 𝗍𝖾𝗑𝗍 𝖾𝖽𝗂𝗍𝗈𝗋 𝖻𝗎𝗂𝗅𝗍 𝖿𝗈𝗋 𝖿𝖺𝗌𝗍,
-
 𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀. 𝖨𝗍 𝖿𝖾𝖺𝗍𝗎𝗋𝖾𝗌 𝖺 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝗂𝗆𝗉𝗅𝖾 𝗂𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾,
-<br>
 𝖼𝗎𝗌𝗍𝗈𝗆𝗂𝗓𝖺𝖻𝗅𝖾 𝗍𝗁𝖾𝗆𝖾𝗌, 𝖺𝗇𝖽 𝗀𝖾𝗍𝗌 𝗈𝗎𝗍 𝗈𝖿 𝗍𝗁𝖾 𝗐𝖺𝗒.
 
 𝖵𝖾𝗅𝖺 𝗎𝗌𝖾𝗌 𝗍𝗁𝖾 [Scintilla](https://scintilla.org/) 𝖾𝗇𝗀𝗂𝗇𝖾 𝖺𝗇𝖽 𝗅𝖾𝗑𝖾𝗋.
