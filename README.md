@@ -96,6 +96,14 @@ menu at current caret position.
 𝗆𝖾𝗇𝗎 𝖺𝗍 𝖼𝗎𝗋𝗋𝖾𝗇𝗍 𝖼𝖺𝗋𝖾𝗍 𝗉𝗈𝗌𝗂𝗍𝗂𝗈𝗇.
 
 <br>
-<img src="images/copy.png" alighn="left" width="20%" alt="copy.png">
+<img src="images/copy.png" align="left" width="20%" alt="copy.png">
+<!--
+Menu items are placed so common choices are closest. Combined with
+the floating menu, this design helps achieve minimal distraction
+from the work flow.
+-->
+𝖬𝖾𝗇𝗎 𝗂𝗍𝖾𝗆𝗌 𝖺𝗋𝖾 𝗉𝗅𝖺𝖼𝖾𝖽 𝗌𝗈 𝖼𝗈𝗆𝗆𝗈𝗇 𝖼𝗁𝗈𝗂𝖼𝖾𝗌 𝖺𝗋𝖾 𝖼𝗅𝗈𝗌𝖾𝗌𝗍. 𝖢𝗈𝗆𝖻𝗂𝗇𝖾𝖽 𝗐𝗂𝗍𝗁
+𝗍𝗁𝖾 𝖿𝗅𝗈𝖺𝗍𝗂𝗇𝗀 𝗆𝖾𝗇𝗎, 𝗍𝗁𝗂𝗌 𝖽𝖾𝗌𝗂𝗀𝗇 𝗁𝖾𝗅𝗉𝗌 𝖺𝖼𝗁𝗂𝖾𝗏𝖾 𝗆𝗂𝗇𝗂𝗆𝖺𝗅 𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇
+𝖿𝗋𝗈𝗆 𝗍𝗁𝖾 𝗐𝗈𝗋𝗄 𝖿𝗅𝗈𝗐.
 
-dfdfgfd  dfs fd dgsf fdg gdf fdg sdgf dgf gfd gdf s dfs
+
