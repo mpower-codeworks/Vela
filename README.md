@@ -142,12 +142,26 @@ and many more similar.
 For a full screen, mouse-free editing experience, you
 can press F11 and use the menu to hide the mouse.
 Vela will remember your preferences, providing a nice,
-distraction-free work space.
+distraction-free work space. WHen hiddedn, the mouse
+is still active, which can be nice if you want to swipe
+somewhere quickly without having to look at the thing.
 -->
+<!--
+The mouse-hide is intentionally a bit loose allowing
+you to see it between the refreshes just a tiny bit during
+a fast swipe. It's one of those bug->feature things.
+-->
+
 𝖥𝗈𝗋 𝖺 𝖿𝗎𝗅𝗅 𝗌𝖼𝗋𝖾𝖾𝗇, 𝗆𝗈𝗎𝗌𝖾-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾, 𝗒𝗈𝗎
 𝖼𝖺𝗇 𝗉𝗋𝖾𝗌𝗌 𝖥𝟣𝟣 𝖺𝗇𝖽 𝗎𝗌𝖾 𝗍𝗁𝖾 𝗆𝖾𝗇𝗎 𝗍𝗈 𝗁𝗂𝖽𝖾 𝗍𝗁𝖾 𝗆𝗈𝗎𝗌𝖾.
 𝖵𝖾𝗅𝖺 𝗐𝗂𝗅𝗅 𝗋𝖾𝗆𝖾𝗆𝖻𝖾𝗋 𝗒𝗈𝗎𝗋 𝗉𝗋𝖾𝖿𝖾𝗋𝖾𝗇𝖼𝖾𝗌, 𝗉𝗋𝗈𝗏𝗂𝖽𝗂𝗇𝗀 𝖺 𝗇𝗂𝖼𝖾,
-𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝗐𝗈𝗋𝗄 𝗌𝗉𝖺𝖼𝖾.
+𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝗐𝗈𝗋𝗄 𝗌𝗉𝖺𝖼𝖾. 𝖶𝖧𝖾𝗇 𝗁𝗂𝖽𝖽𝖾𝖽𝗇, 𝗍𝗁𝖾 𝗆𝗈𝗎𝗌𝖾
+𝗂𝗌 𝗌𝗍𝗂𝗅𝗅 𝖺𝖼𝗍𝗂𝗏𝖾, 𝗐𝗁𝗂𝖼𝗁 𝖼𝖺𝗇 𝖻𝖾 𝗇𝗂𝖼𝖾 𝗂𝖿 𝗒𝗈𝗎 𝗐𝖺𝗇𝗍 𝗍𝗈 𝗌𝗐𝗂𝗉𝖾
+𝗌𝗈𝗆𝖾𝗐𝗁𝖾𝗋𝖾 𝗊𝗎𝗂𝖼𝗄𝗅𝗒 𝗐𝗂𝗍𝗁𝗈𝗎𝗍 𝗁𝖺𝗏𝗂𝗇𝗀 𝗍𝗈 𝗅𝗈𝗈𝗄 𝖺𝗍 𝗍𝗁𝖾 𝗍𝗁𝗂𝗇𝗀.
+
+𝖳𝗁𝖾 𝗆𝗈𝗎𝗌𝖾-𝗁𝗂𝖽𝖾 𝗂𝗌 𝗂𝗇𝗍𝖾𝗇𝗍𝗂𝗈𝗇𝖺𝗅𝗅𝗒 𝖺 𝖻𝗂𝗍 𝗅𝗈𝗈𝗌𝖾 𝖺𝗅𝗅𝗈𝗐𝗂𝗇𝗀
+𝗒𝗈𝗎 𝗍𝗈 𝗌𝖾𝖾 𝗂𝗍 𝖻𝖾𝗍𝗐𝖾𝖾𝗇 𝗍𝗁𝖾 𝗋𝖾𝖿𝗋𝖾𝗌𝗁𝖾𝗌 𝗃𝗎𝗌𝗍 𝖺 𝗍𝗂𝗇𝗒 𝖻𝗂𝗍 𝖽𝗎𝗋𝗂𝗇𝗀
+𝖺 𝖿𝖺𝗌𝗍 𝗌𝗐𝗂𝗉𝖾. 𝖨𝗍'𝗌 𝗈𝗇𝖾 𝗈𝖿 𝗍𝗁𝗈𝗌𝖾 𝖻𝗎𝗀->𝖿𝖾𝖺𝗍𝗎𝗋𝖾 𝗍𝗁𝗂𝗇𝗀𝗌.
 
 <br><br>
 
