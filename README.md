@@ -141,7 +141,7 @@ distraction-free work space.
 𝖵𝖾𝗅𝖺 𝗐𝗂𝗅𝗅 𝗋𝖾𝗆𝖾𝗆𝖻𝖾𝗋 𝗒𝗈𝗎𝗋 𝗉𝗋𝖾𝖿𝖾𝗋𝖾𝗇𝖼𝖾𝗌, 𝗉𝗋𝗈𝗏𝗂𝖽𝗂𝗇𝗀 𝖺 𝗇𝗂𝖼𝖾,
 𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝗐𝗈𝗋𝗄 𝗌𝗉𝖺𝖼𝖾.
 
-<br><br>
+<br>
 
 <img src="images/hidemouse.png" align="left" width="38%" alt="hidemouse.png">
 
