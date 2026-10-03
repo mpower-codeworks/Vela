@@ -133,9 +133,15 @@ and many more similar.
 <!--
 For a full screen, mouse-free editing experience, you
 can press F11 and use the menu to hide the mouse.
+Vela will remember your preferences, providing a nice,
+distraction-free work space.
+
 -->
 𝖥𝗈𝗋 𝖺 𝖿𝗎𝗅𝗅 𝗌𝖼𝗋𝖾𝖾𝗇, 𝗆𝗈𝗎𝗌𝖾-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾, 𝗒𝗈𝗎
-𝖼𝖺𝗇 𝗉𝗋𝖾𝗌𝗌 𝖥𝟣𝟣 𝖺𝗇𝖽 𝗎𝗌𝖾 𝗍𝗁𝖾 𝗆𝖾𝗇𝗎 𝗍𝗈 𝗁𝗂𝖽𝖾 𝗍𝗁𝖾 𝗆𝗈𝗎𝗌𝖾. 
+𝖼𝖺𝗇 𝗉𝗋𝖾𝗌𝗌 𝖥𝟣𝟣 𝖺𝗇𝖽 𝗎𝗌𝖾 𝗍𝗁𝖾 𝗆𝖾𝗇𝗎 𝗍𝗈 𝗁𝗂𝖽𝖾 𝗍𝗁𝖾 𝗆𝗈𝗎𝗌𝖾.
+𝖵𝖾𝗅𝖺 𝗐𝗂𝗅𝗅 𝗋𝖾𝗆𝖾𝗆𝖻𝖾𝗋 𝗒𝗈𝗎𝗋 𝗉𝗋𝖾𝖿𝖾𝗋𝖾𝗇𝖼𝖾𝗌, 𝗉𝗋𝗈𝗏𝗂𝖽𝗂𝗇𝗀 𝖺 𝗇𝗂𝖼𝖾,
+𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝗐𝗈𝗋𝗄 𝗌𝗉𝖺𝖼𝖾.
+
 
 <br><br>
 
