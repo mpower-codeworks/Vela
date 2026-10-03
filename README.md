@@ -130,6 +130,14 @@ and many more similar.
 
 <br>
 <img src="images/nomasmouse.png" width="25%" alt="No Mas Mouse">
+<!--
+For a full screen, mouse-free editing experience, you
+can press F11 and use the menu to hide the mouse.
+-->
+𝖥𝗈𝗋 𝖺 𝖿𝗎𝗅𝗅 𝗌𝖼𝗋𝖾𝖾𝗇, 𝗆𝗈𝗎𝗌𝖾-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀 𝖾𝗑𝗉𝖾𝗋𝗂𝖾𝗇𝖼𝖾, 𝗒𝗈𝗎
+𝖼𝖺𝗇 𝗉𝗋𝖾𝗌𝗌 𝖥𝟣𝟣 𝖺𝗇𝖽 𝗎𝗌𝖾 𝗍𝗁𝖾 𝗆𝖾𝗇𝗎 𝗍𝗈 𝗁𝗂𝖽𝖾 𝗍𝗁𝖾 𝗆𝗈𝗎𝗌𝖾. 
+
+<br><br>
 
 <img src="images/hidemouse.png" align="left" width="38%" alt="hidemouse.png">
 
