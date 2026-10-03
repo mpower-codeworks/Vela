@@ -133,4 +133,4 @@ and many more similar.
 
 <img src="images/hidemouse.png" align="left" width="38%" alt="hidemouse.png">
 
-<img src="images/full.png" align="left" width="50%" alt="full.png">
+<img src="images/full.jpg" align="left" width="50%" alt="full.jpg">
