@@ -77,7 +77,7 @@ Launches Vela with custom settings for that file type.
 </table>
 
 <br>
-<img src="images/themenu.png" width="22%" alt="The Menu">
+<img src="images/themenu.png" width="20%" alt="The Menu">
 
 <!--
 Vela uses the Win32 System Menu instead of the traditional menu bar.
