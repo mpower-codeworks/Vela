@@ -5,6 +5,9 @@ distraction-free editing. It features a custom simple interface,
 customizable themes, and gets out of the way. Vela uses the
 Scintilla engine and lexer.
 -->
+
+## 𝖠 𝗌𝗈𝗎𝗍𝗁𝖾𝗋𝗇 𝖼𝗈𝗇𝗌𝗍𝖾𝗅𝗅𝖺𝗍𝗂𝗈𝗇 𝗍𝗁𝖺𝗍 𝗂𝗌 𝗋𝖾𝗉𝗋𝖾𝗌𝖾𝗇𝗍𝖾𝖽 𝖻𝗒 𝗍𝗁𝖾 𝖿𝗂𝗀𝗎𝗋𝖾 𝗈𝖿 𝖺 𝗌𝗁𝗂𝗉'𝗌 𝗌𝖺𝗂𝗅
+
 𝖵𝖾𝗅𝖺 𝗂𝗌 𝖺 𝗅𝗂𝗀𝗁𝗍𝗐𝖾𝗂𝗀𝗁𝗍 𝗇𝖺𝗍𝗂𝗏𝖾 𝖶𝗂𝗇𝖽𝗈𝗐𝗌 𝗍𝖾𝗑𝗍 𝖾𝖽𝗂𝗍𝗈𝗋 𝖻𝗎𝗂𝗅𝗍 𝖿𝗈𝗋 𝖿𝖺𝗌𝗍,
 𝖽𝗂𝗌𝗍𝗋𝖺𝖼𝗍𝗂𝗈𝗇-𝖿𝗋𝖾𝖾 𝖾𝖽𝗂𝗍𝗂𝗇𝗀. 𝖨𝗍 𝖿𝖾𝖺𝗍𝗎𝗋𝖾𝗌 𝖺 𝖼𝗎𝗌𝗍𝗈𝗆 𝗌𝗂𝗆𝗉𝗅𝖾 𝗂𝗇𝗍𝖾𝗋𝖿𝖺𝖼𝖾,
 𝖼𝗎𝗌𝗍𝗈𝗆𝗂𝗓𝖺𝖻𝗅𝖾 𝗍𝗁𝖾𝗆𝖾𝗌, 𝖺𝗇𝖽 𝗀𝖾𝗍𝗌 𝗈𝗎𝗍 𝗈𝖿 𝗍𝗁𝖾 𝗐𝖺𝗒.<br><br>
