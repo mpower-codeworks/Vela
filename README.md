@@ -55,9 +55,11 @@ Double-clicking each of these files:
     <tr>
         <td align="middle" width="25%" valign="middle">
             <img src="images/sample.png" width="75%" alt="sample.png">
+            𝖢𝗎𝗌𝗍𝗈𝗆 𝖳𝗁𝖾𝗆𝖾 𝖿𝗈𝗋 𝖳𝖾𝗑𝗍 𝖥𝗂𝗅𝖾𝗌
         </td>
         <td align="middle" width="25%" valign="middle">
             <img src="images/sample2.png" width="75%" alt="sample2.png">
+            𝖢𝗎𝗌𝗍𝗈𝗆 𝖳𝗁𝖾𝗆𝖾 𝖿𝗈𝗋 𝖢 𝖲𝗈𝗎𝗋𝖼𝖾 𝖢𝗈𝖽𝖾
         </td>
     </tr>
 </table>
