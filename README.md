@@ -39,7 +39,6 @@ Scintilla engine and lexer.
 
 <br>
 <img src="images/pfr.png" width="53%" alt="Pepperidge Farm Remembers">
-
 <!--
 Vela remembers, too. It saves user style preferences to the Win32 registry
 with a file extension key. This allows the user to set Vela as the default
