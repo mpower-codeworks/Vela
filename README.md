@@ -73,9 +73,11 @@ Launches Vela with custom settings for that file type.
     <tr>
         <td align="left" width="25%" valign="middle">
             <img src="images/vela_sample.jpg" width="100%" alt="vela_sample.jpg">
+            𝖢𝗎𝗌𝗍𝗈𝗆 𝖳𝗁𝖾𝗆𝖾 𝖿𝗈𝗋 𝖳𝖾𝗑𝗍 𝖥𝗂𝗅𝖾𝗌
         </td>
         <td align="left" width="25%" valign="middle">
             <img src="images/vela_sample2.jpg" width="100%" alt="vels_sample2.jpg">
+            𝖢𝗎𝗌𝗍𝗈𝗆 𝖳𝗁𝖾𝗆𝖾 𝖿𝗈𝗋 𝖢 𝖲𝗈𝗎𝗋𝖼𝖾 𝖢𝗈𝖽𝖾
         </td>
     </tr>
 </table>
